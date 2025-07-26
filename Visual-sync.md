@@ -1,4 +1,4 @@
-### On Visual Sync:
+# On Visual Sync...
 Visual sync is a new feature of ArrowVortex intended to assist in syncing charts with complex timing or live-recorded songs with floating BPM. To do so, three actions are implemented:
 * Insert bounding BPM change: Ctrl-B
 * Destructive shift: Alt-B
